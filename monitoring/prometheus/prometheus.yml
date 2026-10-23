@@ -1,0 +1,26 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+  external_labels:
+    project: mithilesh-a4
+
+rule_files:
+  - /etc/prometheus/alerts.yml
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ["127.0.0.1:9094"]
+
+scrape_configs:
+  - job_name: mithilesh-caption
+    static_configs:
+      - targets: ["127.0.0.1:8002"]
+
+  - job_name: mithilesh-node
+    static_configs:
+      - targets: ["127.0.0.1:9101"]
+
+  - job_name: mithilesh-prometheus
+    static_configs:
+      - targets: ["127.0.0.1:9091"]

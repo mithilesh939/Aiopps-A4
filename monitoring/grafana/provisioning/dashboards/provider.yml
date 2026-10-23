@@ -1,0 +1,12 @@
+apiVersion: 1
+
+providers:
+  - name: Mithilesh dashboards
+    orgId: 1
+    folder: Mithilesh A4
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 5
+    allowUiUpdates: false
+    options:
+      path: /etc/grafana/provisioning/dashboards/json

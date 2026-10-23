@@ -1,0 +1,33 @@
+groups:
+  - name: mithilesh-captioning
+    rules:
+      # AI prompt: Alert when Mithilesh's metrics endpoint is unreachable
+      # continuously for 30 seconds.
+      - alert: CaptionMetricsUnavailable
+        expr: up{job="mithilesh-caption"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Mithilesh captioning metrics endpoint is unreachable"
+          description: "Check the Streamlit process and metrics port 8002."
+
+      # AI prompt: Alert when the reachable app reports its model is not ready.
+      - alert: CaptionModelNotReady
+        expr: caption_model_ready{job="mithilesh-caption"} == 0
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "Caption model is not ready"
+          description: "Inspect model loading errors in the Streamlit terminal."
+
+      # AI prompt: Alert when Ubuntu VM available memory remains below 10%.
+      - alert: VMAvailableMemoryLow
+        expr: node_memory_MemAvailable_bytes{job="mithilesh-node"} / node_memory_MemTotal_bytes{job="mithilesh-node"} < 0.10
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Ubuntu VM available memory is below 10%"
+          description: "All VM workloads contribute to this measurement."

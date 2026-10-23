@@ -1,0 +1,19 @@
+
+# Local Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local credentials and configuration
+.env
+.streamlit/secrets.toml
+
+# Generated files
+.cache/
+uploads/
+outputs/
+*.log
+
+# Downloaded model weights
+models/

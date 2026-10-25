@@ -29,3 +29,18 @@ The prompts used for AI-assisted dashboard queries are recorded in
 `scripts/create_dashboard.py`. Attribution for AI-assisted alert
 queries is included in `monitoring/prometheus/alerts.yml`.
 EOF
+
+### AI attribution for queries
+
+ChatGPT assisted with some PromQL queries. The prompt used for the Grafana
+dashboard is commented in `scripts/create_dashboard.py`, which generates
+the dashboard JSON. The generated panel descriptions also include the
+query and its AI attribution.
+
+The prompts used for alert queries are commented beside the rules in
+`monitoring/prometheus/alerts.yml`. My overall use of AI is described
+in `AI_DISCLOSURE.md`.
+
+During evaluation, I will manually explain how the metrics and PromQL
+calculations work, including throughput, mean latency, P95 latency,
+CPU usage, and memory usage.

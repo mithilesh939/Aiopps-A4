@@ -20,10 +20,7 @@ the local alert receiver. I reviewed the results and documented the
 limits I observed, including repeated words in some captions. A
 `success` status confirms processing, not caption accuracy.
 
-I reviewed the AI-assisted material as I integrated and tested it. I
-can explain the main metrics during evaluation: counters track totals,
-gauges show current values, a histogram groups processing times, and
-the Summary provides inference-time sum and count. Throughput is
+I reviewed the AI-assisted material as I integrated and tested it. Throughput is
 calculated from a counter's rate; mean duration is total duration
 divided by the number of observations; and P95 is estimated from
 histogram buckets.

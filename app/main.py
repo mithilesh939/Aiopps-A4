@@ -21,7 +21,7 @@ from transformers import BlipProcessor, BlipForConditionalGeneration
 ROOT = Path(__file__).resolve().parents[1]
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
 MAX_ZIP_BYTES = 50 * 1024 * 1024
-MAX_IMAGES = 20
+MAX_IMAGES = 25
 Image.MAX_IMAGE_PIXELS = 20_000_000
 
 st.set_page_config(page_title="Mithilesh | Image Captioning", layout="wide")
@@ -193,7 +193,7 @@ if "client_slot" not in st.session_state:
 
 st.sidebar.success("CPU model ready")
 st.sidebar.code("Metrics: http://127.0.0.1:8002/metrics")
-st.sidebar.caption("Limits: 20 ZIP images; 8 MiB per image; 50 MiB per ZIP.")
+st.sidebar.caption("Limits: 25 ZIP images; 8 MiB per image; 50 MiB per ZIP.")
 
 mode = st.radio("Upload mode", ["Single", "Bulk"], horizontal=True)
 mode_label = mode.lower()

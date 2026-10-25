@@ -65,7 +65,7 @@ Grafana initially uses admin/admin and requests a password change.
 ## Usage
 
 Single mode accepts JPEG, PNG and WebP files.
-Bulk mode accepts a ZIP containing up to 20 supported images.
+Bulk mode accepts a ZIP containing up to 25 supported images.
 Select Generate captions, then download the results CSV.
 
 Limits: 8 MiB per image and 50 MiB per ZIP.

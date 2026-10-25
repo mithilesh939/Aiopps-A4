@@ -17,3 +17,5 @@ outputs/
 
 # Downloaded model weights
 models/
+/inputs/bulk_imagesA4/
+/*_export.csv
